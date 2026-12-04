@@ -6,7 +6,7 @@ csv = open("log.csv","a")
 csv.write("NEW ENTRY\n")
 csv.write("timestamp,message,hops,senderid,status\n")
 radio.on()
-radio.config(length=64, queue = 10, channel = 42, power = 6, group = 42, data_rate = radio.RATE_1MBIT)
+radio.config(length=64, queue = 10, channel = 42, power = 7, group = 42, data_rate = radio.RATE_1MBIT)
 #packet format: message,num of hops so far, id of sender
 def send_packet(message,senderid,hops=0):
     packet = f"{message},{hops},{senderid}"
