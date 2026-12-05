@@ -1,6 +1,6 @@
 import radio
 from microbit import *
-SENDER_ID = 2
+SENDER_ID = 1
 csv = open("log.csv","w")
 csv.write("NEW ENTRY\n")
 csv.write("timestamp,message,hops,senderid,status\n")
