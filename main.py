@@ -24,7 +24,7 @@ def rebroadcast(packet,maxhops=3):
         radio.send(newpacket)
         return newpacket
 
-#asyncio funcs
+
 def receiver():
     
     packet = radio.receive()
